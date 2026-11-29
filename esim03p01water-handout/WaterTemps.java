@@ -10,6 +10,7 @@ class WaterTemps {
         var hasPrev = false;
 
         var n = s.nextLine();
+        
 
         double prevTemp = 0;
 
@@ -26,15 +27,16 @@ class WaterTemps {
             prevTemp = d;
             hasPrev = true;
         }
-        
-        
-        if (n.equals("average")) {
-            var result = sum / count;
-            System.out.println("Average temperature: " + result);
-        }
 
-        if (n.equals("drops")) {
-            System.out.println("Number of temperature drops: " + drops);
+        var ops = n.split(",");
+        
+        for (var i = 0; i < ops.length; i++) {
+            if (ops[i].equals("average")) {
+                var result = sum / count;
+                System.out.println("Average temperature: " + result);
+            } else if (ops[i].equals("drops")) {
+                System.out.println("Number of temperature drops: " + drops);
+            }
         }
 
         s.close();
