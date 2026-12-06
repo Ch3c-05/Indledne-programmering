@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <title>Report for &ldquo;Water temperatures - Task 2 - test 2&rdquo;</title>
+    <title>Report for &ldquo;Minimum and maximum - Task 2 - test 2&rdquo;</title>
     <style>
       div#compilationArgs, div#compilationOutput, div#input, div#args, div#stderr {
         background: lightgray;
@@ -71,22 +71,27 @@
     </style>
   </head>
   <body>
-    <h1>Report for &ldquo;Water temperatures - Task 2 - test 2&rdquo;</h1>
+    <h1>Report for &ldquo;Minimum and maximum - Task 2 - test 2&rdquo;</h1>
     <p>
-      <em>2026-11-29 13:33:43</em>
+      <em>2026-12-03 09:55:57</em>
     </p>
 
     Overall result:
-    <strong style="background-color: lightgreen; padding: 0.25em;">PASSED</strong>
+    <strong style="background-color: lightcoral; padding: 0.25em;">FAILED</strong>
+
     <h2>Arguments passed to Java for running the program (main class name and command-line arguments)</h2>
     <div id="args">
-      <span class="arg">WaterTemps</span>
+      <span class="arg">MinMax</span> <span class="arg">max</span>
     </div>
 
     <h2>Program input</h2>
     <div id="input">
-      drops<br>
-      1.0
+      42<br>
+      999<br>
+      1000<br>
+      7<br>
+      998<br>
+      997
     </div>
 
     <h2>Program output</h2>
@@ -102,8 +107,8 @@
       </thead>
       <tbody>
               <tr>
-                <th class="lineno">1</th><td class="orig">Number of temperature drops: 0</td>
-                <th class="lineno">1</th><td class="equal">Number of temperature drops: 0</td>
+                <th class="lineno">1</th><td class="orig"><span class="expected">Maximum value: 1000</span></td>
+                <th class="lineno"></th><td class="missing"></td>
               </tr>
 
       </tbody>
