@@ -1,0 +1,6 @@
+Task03Test02.java:10: error: cannot find symbol
+        Comic.saveComics(comics, filename);
+             ^
+  symbol:   method saveComics(Comic[],String)
+  location: class Comic
+1 error
