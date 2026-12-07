@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Report for &ldquo;Exam grades - Task 2 - test 2&rdquo;</title>
+    <style>
+      div#compilationArgs, div#compilationOutput, div#input, div#args, div#stderr {
+        background: lightgray;
+        font-family: "Lucida Console", "Courier New", monospace;
+        line-height: 70%;
+        white-space: pre;
+      }
+      div#errors {
+        background: lightcoral;
+        margin-top: 1em;
+        padding: 1em;
+        padding-top: 1em;
+      }
+      div#errors h2 {
+        margin-top: -0.5em;
+      }
+      div#args span.arg {
+        background-color: lightgray;
+      }
+      table#output, table#stderr {
+        border-spacing: 0;
+        border-collapse: collapse;
+      }
+      div#compilationOutput .noCompilationOutput:after, div#input .noinput:after, div#args .noargs:after, div#errors .noerrors:after, div#stderr .noerrors:after {
+        content: "(None)";
+        color: gray;
+        font-style: italic;
+        font-family: serif;
+        font-size: smaller;
+      }
+      table#output tbody td {
+        font-family: "Lucida Console", "Courier New", monospace;
+        white-space: pre;
+      }
+      table#stderr td {
+        background: lightgray;
+      }
+      table#stderr tbody td {
+        font-family: "Lucida Console", "Courier New", monospace;
+        white-space: pre;
+      }
+      div.hasStdErr {
+        background: yellow;
+        margin-top: 1em;
+        padding: 1em;
+        padding-top: 1em;
+      }
+      div.hasStdErr h2 {
+        margin-top: -0.5em;
+      }
+      th.lineno { color: lightgray; font-weight: normal; font-size: smaller;}
+      td.orig { background: lightgray; }
+      td.different { background: lightcoral; }
+      td.missing { background: lightcoral; }
+      td.missing:after {
+        content: "(Missing line in the program output)";
+        color: darkred;
+        font-style: italic;
+        font-family: serif;
+        font-size: smaller;
+      }
+      td.empty { background: none; }
+      td.equal { background: lightgreen; }
+      span.expected { background-color: gray; }
+      span.produced { background-color: red; }
+    </style>
+  </head>
+  <body>
+    <h1>Report for &ldquo;Exam grades - Task 2 - test 2&rdquo;</h1>
+    <p>
+      <em>2026-12-07 21:44:00</em>
+    </p>
+
+    Overall result:
+    <strong style="background-color: lightcoral; padding: 0.25em;">FAILED</strong>
+
+    <h2>Arguments passed to javac for compiling</h2>
+    <div id="compilationArgs">
+      <span class="arg">Task02Test02.java</span>
+    </div>
+
+    <h2>Compiler output (warnings and errors)</h2>
+    <div id="compilationOutput">
+      <span class="noCompilationOutput"></span>
+    </div>
+
+    <h2>Arguments passed to Java for running the program (main class name and command-line arguments)</h2>
+    <div id="args">
+      <span class="arg">Task02Test02</span>
+    </div>
+
+    <h2>Program input</h2>
+    <div id="input">
+      <span class="noinput"></span>
+    </div>
+
+    <h2>Program output</h2>
+    <table id="output">
+      <caption>Expected output vs. actual program output</caption>
+      <thead>
+        <tr>
+          <td></td>
+          <th>Expected output</th>
+          <td></td>
+          <th>Program output</th>
+        </tr>
+      </thead>
+      <tbody>
+              <tr>
+                <th class="lineno">1</th><td class="orig">Creating new ExamGrade with student 's123456' and grade '12'</td>
+                <th class="lineno">1</th><td class="equal">Creating new ExamGrade with student 's123456' and grade '12'</td>
+              </tr>
+              <tr>
+                <th class="lineno">2</th><td class="orig"><span class="expected">Setting the grade to '12'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">3</th><td class="orig"><span class="expected">    - OK</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">4</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '12'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">5</th><td class="orig"><span class="expected">Setting the grade to '10'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">6</th><td class="orig"><span class="expected">    - OK</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">7</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '10'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">8</th><td class="orig"><span class="expected">Setting the grade to '0002'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">9</th><td class="orig"><span class="expected">    - Failed! Invalid grade: '0002'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">10</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '10'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">11</th><td class="orig"><span class="expected">Setting the grade to '7'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">12</th><td class="orig"><span class="expected">    - OK</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">13</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '7'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">14</th><td class="orig"><span class="expected">Setting the grade to '42'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">15</th><td class="orig"><span class="expected">    - Failed! Invalid grade: '42'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">16</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '7'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">17</th><td class="orig"><span class="expected">Setting the grade to '02'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">18</th><td class="orig"><span class="expected">    - OK</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">19</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '02'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">20</th><td class="orig"><span class="expected">Setting the grade to '0'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">21</th><td class="orig"><span class="expected">    - Failed! Invalid grade: '0'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">22</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '02'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">23</th><td class="orig"><span class="expected">Setting the grade to 'null'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">24</th><td class="orig"><span class="expected">    - Failed! Invalid grade: 'null'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">25</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '02'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">26</th><td class="orig"><span class="expected">Setting the grade to '-3'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">27</th><td class="orig"><span class="expected">    - OK</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">28</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '-3'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">29</th><td class="orig"><span class="expected">Setting the grade to ''...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">30</th><td class="orig"><span class="expected">    - Failed! Invalid grade: ''</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">31</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '-3'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">32</th><td class="orig"><span class="expected">Setting the grade to '11'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">33</th><td class="orig"><span class="expected">    - Failed! Invalid grade: '11'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">34</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '-3'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">35</th><td class="orig"><span class="expected">Setting the grade to '1a'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">36</th><td class="orig"><span class="expected">    - Failed! Invalid grade: '1a'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">37</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '-3'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">38</th><td class="orig"><span class="expected">Setting the grade to 'b'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">39</th><td class="orig"><span class="expected">    - Failed! Invalid grade: 'b'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">40</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '-3'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">41</th><td class="orig"><span class="expected">Setting the grade to '00'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">42</th><td class="orig"><span class="expected">    - OK</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">43</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '00'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">44</th><td class="orig"><span class="expected">Setting the grade to '-03'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">45</th><td class="orig"><span class="expected">    - Failed! Invalid grade: '-03'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">46</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '00'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">47</th><td class="orig"><span class="expected">Setting the grade to 'null'...</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">48</th><td class="orig"><span class="expected">    - Failed! Invalid grade: 'null'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+              <tr>
+                <th class="lineno">49</th><td class="orig"><span class="expected">    - The ExamGrade object now has: id = 's123456', grade = '00'</span></td>
+                <th class="lineno"></th><td class="missing"></td>
+              </tr>
+
+      </tbody>
+    </table>
+
+    <div id="errors">
+      <h2>Program execution errors</h2>
+
+      <h3>Error description</h3>
+
+      <div id="error_reason">
+        Exited with error code 1
+      </div>
+
+      <h3>Warnings and error messages produced during the program execution</h3>
+
+      <div id="stderr">
+        Exception in thread &quot;main&quot; java.lang.IllegalArgumentException: Invalid grade: '12'<br>
+        	at ExamGrade.setGrade(ExamGrade.java:30)<br>
+        	at ExamGrade.&lt;init&gt;(ExamGrade.java:7)<br>
+        	at TestUtils.trySetGrades(TestUtils.java:40)<br>
+        	at Task02Test02.main(Task02Test02.java:22)
+      </div>
+    </div>
+  </body>
+</html>

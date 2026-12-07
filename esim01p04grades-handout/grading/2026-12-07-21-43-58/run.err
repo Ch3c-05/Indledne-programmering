@@ -1,0 +1,5 @@
+Exception in thread "main" java.lang.IllegalArgumentException: Invalid grade: '12'
+	at ExamGrade.setGrade(ExamGrade.java:30)
+	at ExamGrade.<init>(ExamGrade.java:7)
+	at TestUtils.trySetGrades(TestUtils.java:40)
+	at Task02Test02.main(Task02Test02.java:22)
