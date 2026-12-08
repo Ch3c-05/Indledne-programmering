@@ -1,0 +1,90 @@
+Creating new Customer with:
+         name 'null'
+         debit card '1234565678123446'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid customer name: 'null'
+
+Creating new Customer with:
+         name ''
+         debit card '1234565678123446'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid customer name: ''
+
+Creating new Customer with:
+         name ' '
+         debit card '1234565678123446'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid customer name: ' '
+
+Creating new Customer with:
+         name '   '
+         debit card '1234565678123446'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid customer name: '   '
+
+Creating new Customer with:
+         name 'Bob'
+         debit card '1234565678123446'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid customer name: 'Bob'
+
+Creating new Customer with:
+         name 'Astrid Astrup'
+         debit card '1234565678123446'
+         IBAN 'DK46ABCD12345612345678'...
+    - OK: name = 'Astrid Astrup'
+          debit card '1234565678123446'
+          IBAN 'DK46ABCD12345612345678'
+
+Creating new Customer with:
+         name 'Astrid  Astrup'
+         debit card '1234565678123446'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid customer name: 'Astrid  Astrup'
+
+Creating new Customer with:
+         name ' Astrid Astrup'
+         debit card '1234565678123446'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid customer name: ' Astrid Astrup'
+
+Creating new Customer with:
+         name 'Astrid Astrup '
+         debit card '1234565678123446'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid customer name: 'Astrid Astrup '
+
+Creating new Customer with:
+         name 'Astrid K Astrup'
+         debit card '1234565678123446'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid customer name: 'Astrid K Astrup'
+
+Creating new Customer with:
+         name 'Astrid Kaj Astrup '
+         debit card '1234565678123446'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid customer name: 'Astrid Kaj Astrup '
+
+Creating new Customer with:
+         name 'Astrid Kaj Astrup'
+         debit card '1234565678123446'
+         IBAN 'DK46ABCD12345612345678'...
+    - OK: name = 'Astrid Kaj Astrup'
+          debit card '1234565678123446'
+          IBAN 'DK46ABCD12345612345678'
+
+Creating new Customer with:
+         name 'John Ronald Reuel Tolkien'
+         debit card '1234565678123446'
+         IBAN 'DK46ABCD12345612345678'...
+    - OK: name = 'John Ronald Reuel Tolkien'
+          debit card '1234565678123446'
+          IBAN 'DK46ABCD12345612345678'
+
+Creating new Customer with:
+         name 'John Ronald  Reuel Tolkien'
+         debit card '1234565678123446'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid customer name: 'John Ronald  Reuel Tolkien'
+

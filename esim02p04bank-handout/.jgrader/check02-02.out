@@ -1,0 +1,88 @@
+Creating new Customer with:
+         name 'Johanna Josefine Jytte Johannesen'
+         debit card '1234565678923454'
+         IBAN 'DK54ABCD12345667892345'...
+
+Setting the customer debit card to '123456781234567'...
+    - Failed! Invalid debit card: '123456781234567'
+    - The Customer object now has: 
+          name 'Johanna Josefine Jytte Johannesen'
+          debit card '1234565678923454'
+          IBAN 'DK54ABCD12345667892345'
+
+Setting the customer debit card to '1234567812345678'...
+    - OK
+    - The Customer object now has: 
+          name 'Johanna Josefine Jytte Johannesen'
+          debit card '1234567812345678'
+          IBAN 'DK54ABCD12345667892345'
+
+Setting the customer debit card to '12345678123456789'...
+    - OK
+    - The Customer object now has: 
+          name 'Johanna Josefine Jytte Johannesen'
+          debit card '12345678123456789'
+          IBAN 'DK54ABCD12345667892345'
+
+Setting the customer debit card to '123456781234567890'...
+    - OK
+    - The Customer object now has: 
+          name 'Johanna Josefine Jytte Johannesen'
+          debit card '123456781234567890'
+          IBAN 'DK54ABCD12345667892345'
+
+Setting the customer debit card to '1234567812345678901'...
+    - OK
+    - The Customer object now has: 
+          name 'Johanna Josefine Jytte Johannesen'
+          debit card '1234567812345678901'
+          IBAN 'DK54ABCD12345667892345'
+
+Setting the customer debit card to '12345678123456789012'...
+    - Failed! Invalid debit card: '12345678123456789012'
+    - The Customer object now has: 
+          name 'Johanna Josefine Jytte Johannesen'
+          debit card '1234567812345678901'
+          IBAN 'DK54ABCD12345667892345'
+
+Setting the customer debit card to 'null'...
+    - Failed! Invalid debit card: 'null'
+    - The Customer object now has: 
+          name 'Johanna Josefine Jytte Johannesen'
+          debit card '1234567812345678901'
+          IBAN 'DK54ABCD12345667892345'
+
+Setting the customer debit card to ''...
+    - Failed! Invalid debit card: ''
+    - The Customer object now has: 
+          name 'Johanna Josefine Jytte Johannesen'
+          debit card '1234567812345678901'
+          IBAN 'DK54ABCD12345667892345'
+
+Setting the customer debit card to ' '...
+    - Failed! Invalid debit card: ' '
+    - The Customer object now has: 
+          name 'Johanna Josefine Jytte Johannesen'
+          debit card '1234567812345678901'
+          IBAN 'DK54ABCD12345667892345'
+
+Setting the customer debit card to 'blah'...
+    - Failed! Invalid debit card: 'blah'
+    - The Customer object now has: 
+          name 'Johanna Josefine Jytte Johannesen'
+          debit card '1234567812345678901'
+          IBAN 'DK54ABCD12345667892345'
+
+Setting the customer debit card to '123456781234567B'...
+    - Failed! Invalid debit card: '123456781234567B'
+    - The Customer object now has: 
+          name 'Johanna Josefine Jytte Johannesen'
+          debit card '1234567812345678901'
+          IBAN 'DK54ABCD12345667892345'
+
+Setting the customer debit card to '0123123423454567'...
+    - OK
+    - The Customer object now has: 
+          name 'Johanna Josefine Jytte Johannesen'
+          debit card '0123123423454567'
+          IBAN 'DK54ABCD12345667892345'

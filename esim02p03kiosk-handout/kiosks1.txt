@@ -1,0 +1,5 @@
+4
+large,Amager,Laura Lautsen,Bo Bro
+small,Vesterport,Lars Larsen
+small,Nyhavn,Astrid Astrup
+large,Nyholm,Nick Nicolajsen,Judit Junker

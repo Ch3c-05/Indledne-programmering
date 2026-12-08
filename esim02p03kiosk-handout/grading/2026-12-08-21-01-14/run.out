@@ -1,0 +1,4 @@
+Reading kiosks from the file: kiosks3.txt...
+Array of kiosk objects with their types:
+ - Kiosk 0 is of class SmallKiosk
+       small; manager: small; cashier: small

@@ -1,0 +1,102 @@
+Creating new Customer with:
+         name 'Bo Boesen Borup'
+         debit card '1234561234567846'
+         IBAN 'DK46ABCD12345612345678'...
+
+Setting the customer name to 'null'...
+    - Failed! Invalid customer name: 'null'
+    - The Customer object now has: 
+          name 'Bo Boesen Borup'
+          debit card '1234561234567846'
+          IBAN 'DK46ABCD12345612345678'
+
+Setting the customer name to ''...
+    - Failed! Invalid customer name: ''
+    - The Customer object now has: 
+          name 'Bo Boesen Borup'
+          debit card '1234561234567846'
+          IBAN 'DK46ABCD12345612345678'
+
+Setting the customer name to ' '...
+    - Failed! Invalid customer name: ' '
+    - The Customer object now has: 
+          name 'Bo Boesen Borup'
+          debit card '1234561234567846'
+          IBAN 'DK46ABCD12345612345678'
+
+Setting the customer name to '   '...
+    - Failed! Invalid customer name: '   '
+    - The Customer object now has: 
+          name 'Bo Boesen Borup'
+          debit card '1234561234567846'
+          IBAN 'DK46ABCD12345612345678'
+
+Setting the customer name to 'Bob'...
+    - Failed! Invalid customer name: 'Bob'
+    - The Customer object now has: 
+          name 'Bo Boesen Borup'
+          debit card '1234561234567846'
+          IBAN 'DK46ABCD12345612345678'
+
+Setting the customer name to 'Astrid Astrup'...
+    - OK
+    - The Customer object now has: 
+          name 'Astrid Astrup'
+          debit card '1234561234567846'
+          IBAN 'DK46ABCD12345612345678'
+
+Setting the customer name to 'Astrid  Astrup'...
+    - Failed! Invalid customer name: 'Astrid  Astrup'
+    - The Customer object now has: 
+          name 'Astrid Astrup'
+          debit card '1234561234567846'
+          IBAN 'DK46ABCD12345612345678'
+
+Setting the customer name to ' Astrid Astrup'...
+    - Failed! Invalid customer name: ' Astrid Astrup'
+    - The Customer object now has: 
+          name 'Astrid Astrup'
+          debit card '1234561234567846'
+          IBAN 'DK46ABCD12345612345678'
+
+Setting the customer name to 'Astrid Astrup '...
+    - Failed! Invalid customer name: 'Astrid Astrup '
+    - The Customer object now has: 
+          name 'Astrid Astrup'
+          debit card '1234561234567846'
+          IBAN 'DK46ABCD12345612345678'
+
+Setting the customer name to 'Astrid K Astrup'...
+    - Failed! Invalid customer name: 'Astrid K Astrup'
+    - The Customer object now has: 
+          name 'Astrid Astrup'
+          debit card '1234561234567846'
+          IBAN 'DK46ABCD12345612345678'
+
+Setting the customer name to 'Astrid Kaj Astrup '...
+    - Failed! Invalid customer name: 'Astrid Kaj Astrup '
+    - The Customer object now has: 
+          name 'Astrid Astrup'
+          debit card '1234561234567846'
+          IBAN 'DK46ABCD12345612345678'
+
+Setting the customer name to 'Astrid Kaj Astrup'...
+    - OK
+    - The Customer object now has: 
+          name 'Astrid Kaj Astrup'
+          debit card '1234561234567846'
+          IBAN 'DK46ABCD12345612345678'
+
+Setting the customer name to 'John Ronald Reuel Tolkien'...
+    - OK
+    - The Customer object now has: 
+          name 'John Ronald Reuel Tolkien'
+          debit card '1234561234567846'
+          IBAN 'DK46ABCD12345612345678'
+
+Setting the customer name to 'John Ronald  Reuel Tolkien'...
+    - Failed! Invalid customer name: 'John Ronald  Reuel Tolkien'
+    - The Customer object now has: 
+          name 'John Ronald Reuel Tolkien'
+          debit card '1234561234567846'
+          IBAN 'DK46ABCD12345612345678'

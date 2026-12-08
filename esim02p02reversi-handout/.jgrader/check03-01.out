@@ -1,0 +1,28 @@
+Board:
+........
+WBBB.W..
+....WB..
+...WB...
+...BWWWB
+........
+........
+........
+Can we capture horizontally at (8,9)? No.
+Can we capture horizontally at (2,2)? No.
+Can we capture horizontally at (1,0)? No.
+Can we capture horizontally at (1,1)? No.
+Can we capture horizontally at (2,1)? No.
+Can we capture horizontally at (1,5)? No.
+Can we capture horizontally at (3,4)? No.
+Can we capture horizontally at (4,3)? Yes.
+
+Board:
+....
+BWBW
+.BWB
+....
+Can we capture horizontally at (1,0)? Yes.
+Can we capture horizontally at (1,1)? Yes.
+Can we capture horizontally at (2,1)? Yes.
+Can we capture horizontally at (4,3)? No.
+Can we capture horizontally at (3,4)? No.

@@ -1,0 +1,4 @@
+3
+small,Amager Vest,Jens Jensby Jensen
+large,Indre By,Frida Frantzen,Lene Lentz
+small,Dansk Arkitektur Center,Kjeld Kjer

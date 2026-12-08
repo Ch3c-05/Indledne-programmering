@@ -1,0 +1,10 @@
+Reading kiosks from the file: kiosks1.txt...
+Array of kiosk objects with their types:
+ - Kiosk 0 is of class LargeKiosk
+       Amager; manager: Laura Lautsen; cashier: Bo Bro
+ - Kiosk 1 is of class SmallKiosk
+       Vesterport; manager: Lars Larsen; cashier: Lars Larsen
+ - Kiosk 2 is of class SmallKiosk
+       Nyhavn; manager: Astrid Astrup; cashier: Astrid Astrup
+ - Kiosk 3 is of class LargeKiosk
+       Nyholm; manager: Nick Nicolajsen; cashier: Judit Junker

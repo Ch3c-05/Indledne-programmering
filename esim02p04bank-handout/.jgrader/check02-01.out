@@ -1,0 +1,82 @@
+Creating new Customer with:
+         name 'Astrid Astrup'
+         debit card '123456781234567'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid debit card: '123456781234567'
+
+Creating new Customer with:
+         name 'Astrid Astrup'
+         debit card '1234567812345678'
+         IBAN 'DK46ABCD12345612345678'...
+    - OK: name = 'Astrid Astrup'
+          debit card '1234567812345678'
+          IBAN 'DK46ABCD12345612345678'
+
+Creating new Customer with:
+         name 'Astrid Astrup'
+         debit card '12345678123456789'
+         IBAN 'DK46ABCD12345612345678'...
+    - OK: name = 'Astrid Astrup'
+          debit card '12345678123456789'
+          IBAN 'DK46ABCD12345612345678'
+
+Creating new Customer with:
+         name 'Astrid Astrup'
+         debit card '123456781234567890'
+         IBAN 'DK46ABCD12345612345678'...
+    - OK: name = 'Astrid Astrup'
+          debit card '123456781234567890'
+          IBAN 'DK46ABCD12345612345678'
+
+Creating new Customer with:
+         name 'Astrid Astrup'
+         debit card '1234567812345678901'
+         IBAN 'DK46ABCD12345612345678'...
+    - OK: name = 'Astrid Astrup'
+          debit card '1234567812345678901'
+          IBAN 'DK46ABCD12345612345678'
+
+Creating new Customer with:
+         name 'Astrid Astrup'
+         debit card '12345678123456789012'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid debit card: '12345678123456789012'
+
+Creating new Customer with:
+         name 'Astrid Astrup'
+         debit card 'null'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid debit card: 'null'
+
+Creating new Customer with:
+         name 'Astrid Astrup'
+         debit card ''
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid debit card: ''
+
+Creating new Customer with:
+         name 'Astrid Astrup'
+         debit card ' '
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid debit card: ' '
+
+Creating new Customer with:
+         name 'Astrid Astrup'
+         debit card 'blah'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid debit card: 'blah'
+
+Creating new Customer with:
+         name 'Astrid Astrup'
+         debit card '123456781234567B'
+         IBAN 'DK46ABCD12345612345678'...
+    - Failed! Invalid debit card: '123456781234567B'
+
+Creating new Customer with:
+         name 'Astrid Astrup'
+         debit card '0123123423454567'
+         IBAN 'DK46ABCD12345612345678'...
+    - OK: name = 'Astrid Astrup'
+          debit card '0123123423454567'
+          IBAN 'DK46ABCD12345612345678'
+

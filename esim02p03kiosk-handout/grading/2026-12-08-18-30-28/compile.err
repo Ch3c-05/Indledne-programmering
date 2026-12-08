@@ -1,0 +1,6 @@
+Task03Test03.java:8: error: cannot find symbol
+        var kiosks = Kiosk.loadKiosks(filename);
+                          ^
+  symbol:   method loadKiosks(String)
+  location: class Kiosk
+1 error

@@ -1,0 +1,5 @@
+{
+    "name": "Compilation",
+    "compileArgs": ["Customer.java"],
+    "ifFailedSkipRest": true
+}

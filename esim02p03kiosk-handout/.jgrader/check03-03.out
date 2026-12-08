@@ -1,0 +1,8 @@
+Reading kiosks from the file: kiosks3.txt...
+Array of kiosk objects with their types:
+ - Kiosk 0 is of class SmallKiosk
+       Amager Vest; manager: Jens Jensby Jensen; cashier: Jens Jensby Jensen
+ - Kiosk 1 is of class LargeKiosk
+       Indre By; manager: Frida Frantzen; cashier: Lene Lentz
+ - Kiosk 2 is of class SmallKiosk
+       Dansk Arkitektur Center; manager: Kjeld Kjer; cashier: Kjeld Kjer

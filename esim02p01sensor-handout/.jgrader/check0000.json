@@ -1,0 +1,5 @@
+{
+    "name": "Compilation",
+    "compileArgs": ["WaterSensor.java"],
+    "ifFailedSkipRest": true
+}

@@ -1,0 +1,68 @@
+Board:
+....
+.WB.
+.BW.
+....
+
+Trying to play a white piece at 0,3... OK.
+The board is now:
+...W
+.WB.
+.BW.
+....
+
+Trying to play a white piece at 0,3... Failed!
+The board is now:
+...W
+.WB.
+.BW.
+....
+
+Trying to play a black piece at 1,3... OK.
+The board is now:
+...W
+.WBB
+.BW.
+....
+
+Trying to play a black piece at 1,3... Failed!
+The board is now:
+...W
+.WBB
+.BW.
+....
+
+Trying to play a black piece at 1,4... Failed!
+The board is now:
+...W
+.WBB
+.BW.
+....
+
+Trying to play a white piece at 1,4... Failed!
+The board is now:
+...W
+.WBB
+.BW.
+....
+
+Trying to play a black piece at 4,1... Failed!
+The board is now:
+...W
+.WBB
+.BW.
+....
+
+Trying to play a white piece at 4,1... Failed!
+The board is now:
+...W
+.WBB
+.BW.
+....
+
+Trying to play a white piece at 3,1... OK.
+The board is now:
+...W
+.WBB
+.BW.
+.W..
